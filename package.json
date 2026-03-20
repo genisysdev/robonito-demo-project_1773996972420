@@ -1,0 +1,22 @@
+{
+    "name": "robonito-demo-project",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test --reporter=html",
+        "report": "npx playwright show-report"
+    },
+    "devDependencies": {
+        "@playwright/test": "1.50.1",
+        "@faker-js/faker": "^8.4.1",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.2",
+        "@types/node": ""
+    },
+    "dependencies": {
+        "axios": "^1.8.2",
+        "robonito-code-gen-sdk": "^1.0.0",
+        "jsonpath-plus": "^10.3.0",
+        "ajv": "^8.17.1"
+    }
+}
